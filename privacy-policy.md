@@ -1,6 +1,6 @@
 # Kritado Privacy Policy
 
-Effective date December 4, 2026
+Effective date December 9, 2026
 
 This Privacy Policy explains how Kritado handles information when you use the app on Windows, Android, or iOS.
 
@@ -31,6 +31,8 @@ On Windows, you can allow Task Scheduler to start Kritado for a reminder after y
 ## Network use
 
 When you choose to import from Microsoft To Do, Kritado asks Microsoft for read-only access to your task lists. Kritado reads the lists directly from Microsoft and shows a preview on your device. Confirming the import saves the selected tasks in your workspace. You can also open a saved import snapshot offline.
+
+If you connect Google Drive on Windows or Android, Google handles sign-in. Kritado requests access to its own hidden app-data folder. The folder holds encrypted workspace records, supported attachments and the recovery key. Access to that account can recover your workspace. Clearing the Google Drive workspace in Settings requires saving a protected backup and confirming permanent deletion. This keeps the records on your device. Disconnecting alone keeps the cloud copy.
 
 On supported iPhone and iPad builds, choosing iCloud sync stores workspace changes, supported attachments and recovery information in Kritado’s private CloudKit database in your Apple Account. Apple handles account access and storage. Devices signed in to that account can recover the workspace. Sync is optional and operates while Kritado is open. Disconnecting keeps local records and stops future sync. Historical batches and snapshots can retain earlier content. You can manage the app’s iCloud storage in Apple’s settings.
 
